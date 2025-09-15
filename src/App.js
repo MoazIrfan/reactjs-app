@@ -29,7 +29,7 @@ function App() {
     <div className="App">
       <nav className="navbar navbar-light bg-light mb-2">
         <a class="navbar-brand" href="">
-          <img src="./logo_p.png" width="50" height="50" class="d-inline-block" alt="" />
+          <img src="../mi.png" width="50" height="50" class="d-inline-block" alt="" />
           MI
         </a>
       </nav>
